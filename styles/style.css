@@ -73,7 +73,7 @@
   padding: 4px 10px;
   border-block-end: var(--border, 2px solid #000);
   font-size: inherit;
-  font-variation-settings: 'wght' var(--title-weight, 800);
+  font-variation-settings: 'wght' var(--title-weight, 785);
   line-height: 1.21;
 }
 
