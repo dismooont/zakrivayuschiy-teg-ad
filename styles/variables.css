@@ -1,0 +1,33 @@
+/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  --font-main: 'Inter', 'Arial', sans-serif;
+  --font-accent: 'PressStart2P', 'Courier New', monospace;
+  --text-weight: 400;
+  --title-weight: 800;
+
+  --accent-color: #000;
+  --surface-color: #fff;
+  --button-text-color: #fff;
+  --label-color: #000;
+  --label-stroke-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+  --backdrop-color: rgb(0 0 0 / 75%);
+
+  --page-color: #e7e7e7;
+  --page-gradient:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+
+  --border: 2px solid var(--accent-color, #000);
+  --block-width: clamp(23.4375rem, 16.285rem + 30.516vw, 43.75rem);
+  --logo-size: min(13.1vw, clamp(3.0625rem, 2.7105rem + 1.5023vw, 4.0625rem));
+  --title-size: clamp(0.875rem, 0.677rem + 0.845vw, 1.4375rem);
+  --header-gap: clamp(1.25rem, 1.206rem + 0.1878vw, 1.375rem);
+  --header-padding: clamp(7.5rem, 7.357rem + 0.6103vw, 7.9063rem);
+  --section-gap: 100px;
+  --cards-gap: 50px;
+  --content-gap: 25px;
+}
